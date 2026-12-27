@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 3,
- "updated": "2026-12-27T12:08:23.841Z",
+ "rev": 4,
+ "updated": "2026-12-27T12:08:31.476Z",
  "site": {
   "name": "PECO Website House",
   "short": "PECO WH",
@@ -61,17 +61,17 @@
    "msg": "আসসালামু আলাইকুম, আপনার ওয়েবসাইট হাউস দেখে মেসেজ দিচ্ছি।"
   },
   {
-   "id": "c2",
-   "type": "facebook",
-   "label": "ফেসবুক প্রোফাইল",
-   "value": "https://www.facebook.com/salmanfarsi.coom",
-   "msg": ""
-  },
-  {
    "id": "c5",
    "type": "email",
    "label": "ইমেইল",
    "value": "salmanfarsi172007@gmail.com",
+   "msg": ""
+  },
+  {
+   "id": "c2",
+   "type": "facebook",
+   "label": "ফেসবুক প্রোফাইল",
+   "value": "https://www.facebook.com/salmanfarsi.coom",
    "msg": ""
   },
   {
