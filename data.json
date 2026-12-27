@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 11,
- "updated": "2026-12-27T12:13:28.305Z",
+ "rev": 12,
+ "updated": "2026-12-27T12:16:47.804Z",
  "site": {
   "name": "PECO Website House",
   "short": "PECO WH",
@@ -13,9 +13,9 @@
   "accent": "#D97757"
  },
  "season": {
-  "mode": "grisho",
+  "mode": "auto",
   "until": "",
-  "intensity": "mid",
+  "intensity": "auto",
   "city": "dhaka"
  },
  "owner": {
