@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://api.open-meteo.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>PECO Website House</title>
+<meta name="description" content="পেকো ওয়েবসাইট হাউস: আমাদের বানানো সব ওয়েবসাইট এক জায়গায়।">
+<meta name="theme-color" content="#F4F1F0">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PECO WH">
+<meta property="og:title" content="PECO Website House">
+<meta property="og:description" content="আমাদের বানানো সব ওয়েবসাইট এক জায়গায়।">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="anek-bengali.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="app.css">
+<script src="core.js" defer></script>
+<script src="season.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button class="circle" id="menuBtn" type="button" aria-label="মেনু খুলুন"></button>
+    <div class="group">
+      <button id="searchBtn" type="button" aria-label="খুঁজুন"></button>
+      <button id="seasonBtn" type="button" aria-label="এখনকার ঋতু"></button>
+    </div>
+  </header>
+  <main class="main">
+    <div class="pager" id="pager">
+      <section class="page" id="p-home" role="tabpanel" aria-label="হোম"><div class="page-in"></div></section>
+      <section class="page" id="p-contact" role="tabpanel" aria-label="যোগাযোগ"><div class="page-in"></div></section>
+      <section class="page" id="p-about" role="tabpanel" aria-label="কেন এই বাড়ি"><div class="page-in"></div></section>
+      <section class="page" id="p-privacy" role="tabpanel" aria-label="গোপনীয়তা"><div class="page-in"></div></section>
+    </div>
+  </main>
+  <nav class="tabs" id="tabs" aria-label="প্রধান"><div class="tabrow" role="tablist"><span class="ind" aria-hidden="true"></span></div></nav>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="splash" id="splash" aria-hidden="true">
+  <svg class="logo" viewBox="0 0 96 96"><path class="lh" d="M42.9 10.3a8 8 0 0 1 10.2 0l32 26.4a8 8 0 0 1 2.9 6.2V79a9 9 0 0 1-9 9H17a9 9 0 0 1-9-9V42.9a8 8 0 0 1 2.9-6.2z"/><path class="lc" d="M28.5 44h12a4.5 4.5 0 0 1 4.5 4.5v8a4.5 4.5 0 0 1-4.5 4.5h-12a4.5 4.5 0 0 1-4.5-4.5v-8a4.5 4.5 0 0 1 4.5-4.5zM55.5 44h12a4.5 4.5 0 0 1 4.5 4.5v8a4.5 4.5 0 0 1-4.5 4.5h-12a4.5 4.5 0 0 1-4.5-4.5v-8a4.5 4.5 0 0 1 4.5-4.5zM28.5 67h12a4.5 4.5 0 0 1 4.5 4.5v8a4.5 4.5 0 0 1-4.5 4.5h-12a4.5 4.5 0 0 1-4.5-4.5v-8a4.5 4.5 0 0 1 4.5-4.5zM51 88V75.5a10.5 10.5 0 0 1 21 0V88z"/></svg>
+</div>
+<noscript><p class="nojs">এই সাইট দেখতে ব্রাউজারে JavaScript চালু করুন।</p></noscript>
+</body>
+</html>
