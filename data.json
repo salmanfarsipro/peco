@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 13,
- "updated": "2026-12-27T12:33:49.974Z",
+ "rev": 14,
+ "updated": "2026-12-28T06:23:30.397Z",
  "site": {
   "name": "PECO Website House",
   "short": "PECO WH",
@@ -35,8 +35,8 @@
  "sites": [
   {
    "id": "my5txvm6k510hu",
-   "url": "https://salmanfarsipro.github.io/bangla-calculator/",
    "name": "Bangla Calculator",
+   "url": "https://salmanfarsipro.github.io/bangla-calculator/",
    "note": "",
    "icon": "",
    "pin": false,
@@ -44,21 +44,12 @@
   },
   {
    "id": "my5txvo51q21skn",
-   "url": "https://salmanfarsipro.github.io/bazarlist/",
    "name": "Bazarlist",
+   "url": "https://salmanfarsipro.github.io/bazarlist/",
    "note": "",
    "icon": "",
    "pin": false,
    "at": "2026-12-27T12:33:49.974Z"
-  },
-  {
-   "id": "s1",
-   "name": "Quran Words",
-   "url": "https://salmanfarsipro.github.io/quran-words/",
-   "note": "কুরআন ওয়ার্ডস, শব্দে শব্দে অনুবাদ",
-   "icon": "",
-   "pin": false,
-   "at": ""
   },
   {
    "id": "s2",
