@@ -1,7 +1,7 @@
 {
  "v": 1,
- "rev": 19,
- "updated": "2026-12-28T08:38:50.729Z",
+ "rev": 20,
+ "updated": "2026-12-29T05:44:23.619Z",
  "site": {
   "name": "PECO Website House",
   "short": "PECO WH",
@@ -34,9 +34,18 @@
  },
  "sites": [
   {
+   "id": "my8a71gm114zr0x",
+   "url": "https://salmanfarsipro.github.io/study-time.com/",
+   "name": "Study Time Com",
+   "note": "",
+   "icon": "",
+   "pin": false,
+   "at": "2026-12-29T05:44:23.590Z"
+  },
+  {
    "id": "my70zj8t1yn3hie",
-   "url": "https://salmanfarsipro.github.io/Data.calculator/",
    "name": "Data Calculator",
+   "url": "https://salmanfarsipro.github.io/Data.calculator/",
    "note": "",
    "icon": "",
    "pin": false,
